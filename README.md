@@ -24,7 +24,7 @@ npm run dev
 2. Supabase Dashboard → SQL Editor дээр `supabase/schema.sql`-ийг ажиллуулна.
 3. Нүүр хуудасны бүртгэлийн form-оор туршина.
 
-GitHub Pages дээр бүртгэл ажиллуулах бол repository → Settings → Secrets and variables → Actions → Variables хэсэгт дээрх хоёр утгыг `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` нэрээр нэмнэ. Эдгээр нь browser-д нийтэд харагддаг Supabase anon key тул service role key-г бүү ашигла.
+GitHub Pages дээр бүртгэл ажиллуулах бол repository → Settings → Secrets and variables → Actions → Variables хэсэгт дээрх хоёр утгыг `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` нэрээр нэмнэ. Эдгээр нь browser-д нийтэд харагддаг Supabase anon key тул service role key-г бүү ашигла. Variables нэмэх эсвэл өөрчлөх бүрт GitHub Actions-ийн deploy workflow-г дахин ажиллуулж утгуудыг сайтад шинэчилнэ.
 
 GitHub Pages-ийг эхний удаа идэвхжүүлэхдээ repository → Settings → Pages → Build and deployment → Source дээр **GitHub Actions**-ийг сонгоно. Дараагийн `main` push бүрт workflow автоматаар deploy хийнэ.
 
