@@ -24,14 +24,15 @@ npm run dev
 2. Supabase Dashboard → SQL Editor дээр `supabase/schema.sql`-ийг ажиллуулна.
 3. Нүүр хуудасны бүртгэлийн form-оор туршина.
 
-GitHub Pages дээр бүртгэл ажиллуулах бол repository → Settings → Secrets and variables → Actions → Variables хэсэгт дээрх хоёр утгыг `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` нэрээр нэмнэ. Эдгээр нь browser-д нийтэд харагддаг Supabase anon key тул service role key-г бүү ашигла. Variables нэмэх эсвэл өөрчлөх бүрт GitHub Actions-ийн deploy workflow-г дахин ажиллуулж утгуудыг сайтад шинэчилнэ.
+GitHub Pages дээр бүртгэл ажиллуулах бол repository → Settings → Secrets and variables → Actions → Variables хэсэгт `NEXT_PUBLIC_SUPABASE_URL` болон `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` утгуудыг нэмнэ. Хуучин anon key ашиглаж байгаа бол `NEXT_PUBLIC_SUPABASE_ANON_KEY`-г мөн дэмжинэ. Эдгээр public key нь browser-д нийтэд харагддаг тул зөвхөн Supabase publishable/anon key ашиглаж, service role key-г хэзээ ч бүү байрлуул. Variables нэмэх эсвэл өөрчлөх бүрт GitHub Actions-ийн deploy workflow-г дахин ажиллуулж утгуудыг сайтад шинэчилнэ.
 
 GitHub Pages-ийг эхний удаа идэвхжүүлэхдээ repository → Settings → Pages → Build and deployment → Source дээр **GitHub Actions**-ийг сонгоно. Дараагийн `main` push бүрт workflow автоматаар deploy хийнэ.
 
 | Түлхүүр | Утга |
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon/public key |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key (preferred) |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Legacy anon key (optional alternative) |
 
 Service role key-г frontend-д эсвэл `NEXT_PUBLIC_` хувьсагчид хэзээ ч бүү байрлуул.
 
