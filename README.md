@@ -1,6 +1,6 @@
 # EcoClub
 
-EcoClub-ийн вебсайтын demo v1. Next.js App Router, React, TypeScript болон Supabase ашиглана.
+EcoClub-ийн вебсайтын demo v1. Next.js App Router, React, TypeScript болон Supabase ашиглана. GitHub Actions нь `main` branch руу push хийхэд GitHub Pages-д автоматаар байршуулна.
 
 ## Шаардлага
 
@@ -24,6 +24,10 @@ npm run dev
 2. Supabase Dashboard → SQL Editor дээр `supabase/schema.sql`-ийг ажиллуулна.
 3. Нүүр хуудасны бүртгэлийн form-оор туршина.
 
+GitHub Pages дээр бүртгэл ажиллуулах бол repository → Settings → Secrets and variables → Actions → Variables хэсэгт дээрх хоёр утгыг `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` нэрээр нэмнэ. Эдгээр нь browser-д нийтэд харагддаг Supabase anon key тул service role key-г бүү ашигла.
+
+GitHub Pages-ийг эхний удаа идэвхжүүлэхдээ repository → Settings → Pages → Build and deployment → Source дээр **GitHub Actions**-ийг сонгоно. Дараагийн `main` push бүрт workflow автоматаар deploy хийнэ.
+
 | Түлхүүр | Утга |
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
@@ -35,7 +39,6 @@ Service role key-г frontend-д эсвэл `NEXT_PUBLIC_` хувьсагчид �
 
 ```text
 app/
-  api/join/route.ts    # Supabase-д гишүүний хүсэлт хадгалах API
   globals.css          # Responsive загвар
   layout.tsx           # Үндсэн layout, metadata
   page.tsx             # Landing page
@@ -44,7 +47,7 @@ components/
   join-form.tsx        # Гишүүнээр бүртгүүлэх form
 lib/
   supabase/
-    server.ts          # Server-side Supabase client
+    browser.ts         # Browser-side Supabase client
 supabase/
   schema.sql           # members хүснэгт ба RLS policy
 ```

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { FormEvent } from "react";
+import { createSupabaseBrowserClient } from "@/lib/supabase/browser";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
@@ -23,15 +24,20 @@ export default function JoinForm() {
     };
 
     try {
-      const response = await fetch("/api/join", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const result = (await response.json()) as { error?: string };
-      if (!response.ok) {
-        throw new Error(result.error ?? "Бүртгүүлэхэд алдаа гарлаа.");
+      const supabase = createSupabaseBrowserClient();
+      if (!supabase) {
+        throw new Error("Бүртгэл хадгалах Supabase тохиргоо хийгдээгүй байна.");
       }
+
+      const { error } = await supabase.from("members").insert(payload);
+      if (error) {
+        if (error.code === "23505") {
+          throw new Error("Энэ и-мэйл хаяг бүртгэлтэй байна.");
+        }
+        console.error("EcoClub member registration failed:", error.message);
+        throw new Error("Бүртгэлийг хадгалж чадсангүй. Дахин оролдоно уу.");
+      }
+
       setState("success");
       setMessage("Баярлалаа! Тун удахгүй тантай холбогдоно.");
       form.reset();
