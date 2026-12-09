@@ -14,6 +14,7 @@ function LeafMark() {
 const links = [
   { href: "#about", label: "Бидний тухай" },
   { href: "#initiatives", label: "Санаачилгууд" },
+  { href: "#planet", label: "Дэлхийн төлөв" },
   { href: "#events", label: "Эвентүүд" },
 ];
 
@@ -22,30 +23,38 @@ export default function SiteHeader() {
 
   return (
     <header className="site-header">
-      <div className="page-width header-inner">
-        <a className="brand" href="#home" aria-label="EcoClub нүүр хуудас">
-          <span className="brand-mark"><LeafMark /></span>
-          <span className="brand-name">eco<span>club</span></span>
-        </a>
-        <button
-          aria-expanded={open}
-          aria-label={open ? "Цэс хаах" : "Цэс нээх"}
-          className="menu-toggle"
-          onClick={() => setOpen(!open)}
-          type="button"
-        >
-          <span /><span />
-        </button>
-        <nav className={open ? "main-nav is-open" : "main-nav"} aria-label="Үндсэн цэс">
-          {links.map((link) => (
-            <a href={link.href} key={link.href} onClick={() => setOpen(false)}>
-              {link.label}
-            </a>
-          ))}
-          <a className="nav-join" href="#join" onClick={() => setOpen(false)}>
-            Нэгдэх <span aria-hidden="true">↗</span>
+      <div className="masthead">
+        <div className="page-width masthead-inner">
+          <a className="brand" href="#home" aria-label="EcoClub нүүр хуудас">
+            <span className="brand-mark"><LeafMark /></span>
+            <span className="brand-name">eco<span>club</span></span>
           </a>
-        </nav>
+          <p className="masthead-tagline">Байгальд ээлтэй амьдрал<br />жижиг үйлдлээс эхэлнэ.</p>
+          <a className="masthead-link" href="#planet">ДЭЛХИЙН ТӨЛӨВИЙГ УНШИХ <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div className="nav-band">
+        <div className="page-width nav-inner">
+          <button
+            aria-expanded={open}
+            aria-label={open ? "Цэс хаах" : "Цэс нээх"}
+            className="menu-toggle"
+            onClick={() => setOpen(!open)}
+            type="button"
+          >
+            <span /><span />
+          </button>
+          <nav className={open ? "main-nav is-open" : "main-nav"} aria-label="Үндсэн цэс">
+            {links.map((link) => (
+              <a href={link.href} key={link.href} onClick={() => setOpen(false)}>
+                {link.label}
+              </a>
+            ))}
+            <a className="nav-join" href="#join" onClick={() => setOpen(false)}>
+              Нэгдэх <span aria-hidden="true">↗</span>
+            </a>
+          </nav>
+        </div>
       </div>
     </header>
   );

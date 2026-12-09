@@ -33,18 +33,36 @@ const initiatives = [
 
 const events = [
   {
-    day: "12",
-    month: "АРВАНХОЁРДУГААР САР",
-    title: "Хуванцрын хэрэглээг бууруулъя",
-    detail: "Eco Hub · 11:00",
-    tag: "ЭКО УУЛЗАЛТ",
+    day: "III",
+    month: "САРЫН СҮҮЛИЙН БЯМБА",
+    title: "Дэлхийн цаг",
+    detail: "Гэрлээ нэг цаг унтрааж, байгальд ээлтэй сонголтоо хуваалцаарай.",
+    tag: "ГУРАВДУГААР САР",
+    href: "https://www.earthhour.org/",
   },
   {
-    day: "19",
-    month: "АРВАНХОЁРДУГААР САР",
-    title: "Өвлийн эко өдөрлөг",
-    detail: "Улаанбаатар · 13:00",
-    tag: "ХАМТЫН ӨДӨРЛӨГ",
+    day: "22",
+    month: "ЖИЛ БҮР",
+    title: "Эх дэлхийн өдөр",
+    detail: "Нутгийнхаа байгальд тустай нэг үйлдэл сонгон хамтдаа хэрэгжүүлээрэй.",
+    tag: "ДӨРӨВДҮГЭЭР САР",
+    href: "https://www.earthday.org/",
+  },
+  {
+    day: "05",
+    month: "ЖИЛ БҮР",
+    title: "Дэлхийн байгаль орчны өдөр",
+    detail: "НҮБ-ын Байгаль орчны хөтөлбөрийн дэлхий нийтийн уриалгад нэгдээрэй.",
+    tag: "ЗУРГААДУГААР САР",
+    href: "https://www.worldenvironmentday.global/",
+  },
+  {
+    day: "IX",
+    month: "ЕСДҮГЭЭР САРЫН 3 ДАХЬ БЯМБА",
+    title: "Дэлхийн цэвэрлэгээний өдөр",
+    detail: "Орон нутгийн цэвэрлэгээ, хог ангилан ялгах аянд оролцоорой.",
+    tag: "ЕСДҮГЭЭР САР",
+    href: "https://www.worldcleanupday.org/",
   },
 ];
 
@@ -102,25 +120,42 @@ export default function Home() {
           <div className="hero-index">01 — 03</div>
         </section>
 
-        <section className="impact-strip" aria-label="EcoClub-ийн үзүүлэлт">
-          <div className="page-width impact-inner">
-            <p className="impact-intro">ХАМТДАА БҮТЭЭСЭН<br />ӨӨРЧЛӨЛТ</p>
-            <div className="impact-stat">
-              <strong>1,200<span>+</span></strong>
-              <span>НЭГДСЭН ЗАЛУУС</span>
+        <section className="world-dashboard section-pad page-width" id="planet">
+          <div className="dashboard-heading">
+            <div>
+              <p className="eyebrow"><span /> ЭХ ДЭЛХИЙН ТӨЛӨВ</p>
+              <h2>Манай дэлхий <em>одоо.</em></h2>
+              <p className="dashboard-intro">
+                Уур амьсгалын өөрчлөлт дэлхийн өнцөг булан бүрд мэдрэгдэж байна.
+                Дэлхийн цаг уурын байгууллагын 2024 оны нэгтгэсэн хэмжилтийг эндээс хараарай.
+              </p>
             </div>
-            <div className="impact-stat">
-              <strong>3,500<span>+</span></strong>
-              <span>ТАРЬСАН МОД</span>
-            </div>
-            <div className="impact-stat">
-              <strong>24</strong>
-              <span>ЗОХИОН БАЙГУУЛСАН АЯН</span>
-            </div>
-            <div className="impact-stamp" aria-hidden="true">
-              <LeafMark />
-              <span>ACT<br />LOCAL</span>
-            </div>
+            <span className="data-badge">2024 ОНЫ ДЭЛХИЙН ҮЗҮҮЛЭЛТ</span>
+          </div>
+          <div className="dashboard-grid">
+            <article className="planet-card planet-temperature">
+              <span className="planet-card-label">ДЭЛХИЙН ДУНДАЖ ТЕМПЕРАТУР</span>
+              <strong>+1.55<small>°C</small></strong>
+              <p>2024 он аж үйлдвэрийн өмнөх үеэс дунджаар 1.55°C дулаан, бүртгэгдсэн хамгийн халуун жил байв.</p>
+              <a href="https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level" target="_blank" rel="noreferrer">
+                WMO тайланг үзэх <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article className="planet-card planet-carbon">
+              <span className="planet-card-label">АГААР МАНДАЛ ДАХЬ CO₂</span>
+              <strong>423.9<small> ppm</small></strong>
+              <p>2024 оны дэлхийн дундаж CO₂ агууламж хэмжилтийн түүхэн дээд түвшинд хүрсэн.</p>
+              <a href="https://wmo.int/news/media-centre/greenhouse-gas-concentrations-hit-record-high-again-2024" target="_blank" rel="noreferrer">
+                WMO тайланг үзэх <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <aside className="planet-note">
+              <div className="note-heading"><span aria-hidden="true">✳</span> ЮУ ӨӨРЧЛӨГДӨЖ БАЙНА ВЭ?</div>
+              <p>Хэт халалт, ган, үер, ой хээрийн түймэр нь хүнс, ус, эрүүл мэнд, амьдрах орчинд эрсдэл үүсгэж байна.</p>
+              <p className="source-note">
+                2024 оны нэг жилийн температур +1.5°C-ийг давсан нь урт хугацааны Парисын хэлэлцээрийн босго давсан гэсэн үг биш. Эх сурвалж: Дэлхийн цаг уурын байгууллага (WMO).
+              </p>
+            </aside>
           </div>
         </section>
 
@@ -182,11 +217,9 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <p className="eyebrow"><span /> ХАМТДАА ХИЙЦГЭЭЕ</p>
-              <h2>Удахгүй болох <em>эвентүүд.</em></h2>
+              <h2>Дэлхийгээ хамгаалах <em>өдрүүд.</em></h2>
             </div>
-            <a className="text-link dark-link" href="#join">
-              Бүх эвент <span aria-hidden="true">↗</span>
-            </a>
+            <p className="events-intro">Жил бүрийн олон улсын аян, өдрүүдэд нэгдэж өөрийн орчиндоо бодит алхам хийгээрэй.</p>
           </div>
           <div className="event-list">
             {events.map((event) => (
@@ -200,10 +233,11 @@ export default function Home() {
                   <h3>{event.title}</h3>
                 </div>
                 <p className="event-detail">{event.detail}</p>
-                <a className="event-arrow" href="#join" aria-label={`${event.title} эвентэд нэгдэх`}>↗</a>
+                <a className="event-arrow" href={event.href} target="_blank" rel="noreferrer" aria-label={`${event.title} албан ёсны мэдээллийг нээх`}>↗</a>
               </article>
             ))}
           </div>
+          <p className="event-disclaimer">Эдгээр нь олон улсын давтамжит өдрүүд бөгөөд орон нутгийн арга хэмжээний огноо, бүртгэл жил бүр өөрчлөгдөж болно.</p>
         </section>
 
         <section className="join-section" id="join">
