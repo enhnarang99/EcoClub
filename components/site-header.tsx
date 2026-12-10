@@ -13,9 +13,7 @@ function LeafMark() {
 
 const links = [
   { href: "#about", label: "Бидний тухай" },
-  { href: "#initiatives", label: "Санаачилгууд" },
-  { href: "#planet", label: "Дэлхийн төлөв" },
-  { href: "#events", label: "Эвентүүд" },
+  { href: "#work", label: "Бидний ажил" },
 ];
 
 export default function SiteHeader() {
@@ -29,8 +27,8 @@ export default function SiteHeader() {
             <span className="brand-mark"><LeafMark /></span>
             <span className="brand-name">eco<span>club</span></span>
           </a>
-          <p className="masthead-tagline">Байгальд ээлтэй амьдрал<br />жижиг үйлдлээс эхэлнэ.</p>
-          <a className="masthead-link" href="#planet">ДЭЛХИЙН ТӨЛӨВИЙГ УНШИХ <span aria-hidden="true">↗</span></a>
+          <p className="masthead-tagline">Сургуулиасаа эхэлье<br />бага багаар, хамтдаа.</p>
+          <a className="masthead-link" href="#work">БИДНИЙ АЖИЛ <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div className="nav-band">

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "EcoClub — Байгальд ээлтэй ирээдүйг хамтдаа",
+  title: "EcoClub — Сургуулийн эко клуб",
   description:
-    "Байгальд ээлтэй амьдралын хэв маягийг түгээж, жижиг үйлдлээр том өөрчлөлт бүтээх залуусын нэгдэл.",
+    "Сургуулийнхаа орчинд хог ангилах, байгальд ээлтэй дадлыг дэмжих сурагчдын эко клуб.",
 };
 
 export default function RootLayout({

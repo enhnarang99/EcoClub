@@ -1,68 +1,27 @@
 import JoinForm from "@/components/join-form";
 import SiteHeader from "@/components/site-header";
 
-const initiatives = [
+const activities = [
   {
     number: "01",
-    icon: "🌱",
-    title: "Ногоон хот",
-    description:
-      "Хотынхоо өнгө үзэмж, агаарыг сайжруулах мод тарих болон ногоон байгууламжийн аян.",
-    label: "МОД ТАРИХ",
+    status: "ОРОЛЦСОН",
+    title: "Zero Cancer, Zero Carbon",
+    description: "Бид энэ арга хэмжээнд оролцсон.",
     tone: "sage",
   },
   {
     number: "02",
-    icon: "♻️",
-    title: "Хоггүй орчин",
-    description:
-      "Ангилан ялгалтыг хэвшүүлж, нэг удаагийн хэрэглээг багасгах бодит алхмууд.",
-    label: "АНГИЛАН ЯЛГАХ",
+    status: "ЭНЭ ЖИЛИЙН ТӨЛӨВЛӨГӨӨ",
+    title: "Анги бүрт хуванцрын сав",
+    description: "Сургуулийнхаа анги бүрт хуванцар цуглуулах сав байрлуулахаар төлөвлөж байна.",
     tone: "sand",
   },
   {
     number: "03",
-    icon: "🌍",
-    title: "Эко боловсрол",
-    description:
-      "Байгальд ээлтэй дадлыг өдөр тутмын амьдралдаа хэрэгжүүлэх мэдлэг, урам зориг.",
-    label: "ХАМТДАА СУРАЛЦАХ",
+    status: "ЦААШДЫН САНАА",
+    title: "Дараагийн алхмууд",
+    description: "Хоёрдугаар сард thrift event хийх санаатай. Дараа нь цаас ангилах хэсэг нэмэх боломжийг судална.",
     tone: "blue",
-  },
-];
-
-const events = [
-  {
-    day: "III",
-    month: "САРЫН СҮҮЛИЙН БЯМБА",
-    title: "Дэлхийн цаг",
-    detail: "Гэрлээ нэг цаг унтрааж, байгальд ээлтэй сонголтоо хуваалцаарай.",
-    tag: "ГУРАВДУГААР САР",
-    href: "https://www.earthhour.org/",
-  },
-  {
-    day: "22",
-    month: "ЖИЛ БҮР",
-    title: "Эх дэлхийн өдөр",
-    detail: "Нутгийнхаа байгальд тустай нэг үйлдэл сонгон хамтдаа хэрэгжүүлээрэй.",
-    tag: "ДӨРӨВДҮГЭЭР САР",
-    href: "https://www.earthday.org/",
-  },
-  {
-    day: "05",
-    month: "ЖИЛ БҮР",
-    title: "Дэлхийн байгаль орчны өдөр",
-    detail: "НҮБ-ын Байгаль орчны хөтөлбөрийн дэлхий нийтийн уриалгад нэгдээрэй.",
-    tag: "ЗУРГААДУГААР САР",
-    href: "https://www.worldenvironmentday.global/",
-  },
-  {
-    day: "IX",
-    month: "ЕСДҮГЭЭР САРЫН 3 ДАХЬ БЯМБА",
-    title: "Дэлхийн цэвэрлэгээний өдөр",
-    detail: "Орон нутгийн цэвэрлэгээ, хог ангилан ялгах аянд оролцоорой.",
-    tag: "ЕСДҮГЭЭР САР",
-    href: "https://www.worldcleanupday.org/",
   },
 ];
 
@@ -89,20 +48,27 @@ export default function Home() {
       <SiteHeader />
       <main>
         <section className="hero" id="home">
-          <div className="hero-photo" aria-hidden="true" />
-          <div className="hero-shade" aria-hidden="true" />
+          <div className="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 360 360" fill="none">
+              <circle cx="181" cy="181" r="137" fill="#DDE8C7" />
+              <circle cx="181" cy="181" r="105" fill="#8CB4A1" />
+              <path d="M92 150c20-17 33-15 44-5l12 18-16 17-28-2-12-28Zm91-61 24 11 8 24-19 16-22-12-4-23 13-16Zm44 105 27-9 23 14-5 25-26 9-21-16 2-23Zm-97 37 25-14 25 12 3 27-21 17-27-13-5-29Z" fill="#D5D99A" />
+              <path d="M180 144c-2-31 13-51 40-62 1 27-11 48-40 62Zm-1 7c-23-23-45-24-69-10 18 21 41 25 69 10Zm2 0c18-22 39-27 65-17-14 23-36 31-65 17Z" fill="#557C54" />
+              <path d="M181 145v39" stroke="#557C54" strokeWidth="5" strokeLinecap="round" />
+              <circle cx="181" cy="181" r="137" stroke="#F8F7EF" strokeWidth="2" />
+            </svg>
+          </div>
           <div className="hero-content page-width">
             <p className="eyebrow hero-eyebrow">
-              <span /> БАЙГАЛЬД ЭЭЛТЭЙ ИРЭЭДҮЙН ТӨЛӨӨ
+              <span /> СУРГУУЛИЙН ЭКО КЛУБ
             </p>
             <h1>
-              Жижиг үйлдэл.
+              Сургуульдаа
               <br />
-              <em>Том өөрчлөлт.</em>
+              <em>ногоон алхам.</em>
             </h1>
             <p className="hero-copy">
-              Бидний өнөөдрийн сонголт маргаашийн дэлхийг бүтээнэ.
-              <br className="desktop-break" /> Ногоон ирээдүйг хамтдаа эхлүүлье.
+              Сургуульдаа хог ангилах боломж бүрдүүлж, байгальд ээлтэй дадлыг дэмжинэ.
             </p>
             <div className="hero-actions">
               <a className="button button-lime" href="#join">
@@ -117,127 +83,65 @@ export default function Home() {
             <span className="note-line" />
             <span>Өнөөдөр эхэл. Ирээдүйд нөлөөл.</span>
           </div>
-          <div className="hero-index">01 — 03</div>
-        </section>
-
-        <section className="world-dashboard section-pad page-width" id="planet">
-          <div className="dashboard-heading">
-            <div>
-              <p className="eyebrow"><span /> ЭХ ДЭЛХИЙН ТӨЛӨВ</p>
-              <h2>Манай дэлхий <em>одоо.</em></h2>
-              <p className="dashboard-intro">
-                Уур амьсгалын өөрчлөлт дэлхийн өнцөг булан бүрд мэдрэгдэж байна.
-                Дэлхийн цаг уурын байгууллагын 2024 оны нэгтгэсэн хэмжилтийг эндээс хараарай.
-              </p>
-            </div>
-            <span className="data-badge">2024 ОНЫ ДЭЛХИЙН ҮЗҮҮЛЭЛТ</span>
-          </div>
-          <div className="dashboard-grid">
-            <article className="planet-card planet-temperature">
-              <span className="planet-card-label">ДЭЛХИЙН ДУНДАЖ ТЕМПЕРАТУР</span>
-              <strong>+1.55<small>°C</small></strong>
-              <p>2024 он аж үйлдвэрийн өмнөх үеэс дунджаар 1.55°C дулаан, бүртгэгдсэн хамгийн халуун жил байв.</p>
-              <a href="https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level" target="_blank" rel="noreferrer">
-                WMO тайланг үзэх <span aria-hidden="true">↗</span>
-              </a>
-            </article>
-            <article className="planet-card planet-carbon">
-              <span className="planet-card-label">АГААР МАНДАЛ ДАХЬ CO₂</span>
-              <strong>423.9<small> ppm</small></strong>
-              <p>2024 оны дэлхийн дундаж CO₂ агууламж хэмжилтийн түүхэн дээд түвшинд хүрсэн.</p>
-              <a href="https://wmo.int/news/media-centre/greenhouse-gas-concentrations-hit-record-high-again-2024" target="_blank" rel="noreferrer">
-                WMO тайланг үзэх <span aria-hidden="true">↗</span>
-              </a>
-            </article>
-            <aside className="planet-note">
-              <div className="note-heading"><span aria-hidden="true">✳</span> ЮУ ӨӨРЧЛӨГДӨЖ БАЙНА ВЭ?</div>
-              <p>Хэт халалт, ган, үер, ой хээрийн түймэр нь хүнс, ус, эрүүл мэнд, амьдрах орчинд эрсдэл үүсгэж байна.</p>
-              <p className="source-note">
-                2024 оны нэг жилийн температур +1.5°C-ийг давсан нь урт хугацааны Парисын хэлэлцээрийн босго давсан гэсэн үг биш. Эх сурвалж: Дэлхийн цаг уурын байгууллага (WMO).
-              </p>
-            </aside>
-          </div>
+          <div className="hero-index"><LeafMark /> ЖИЖИГ АЛХАМ</div>
         </section>
 
         <section className="about section-pad page-width" id="about">
           <div className="about-visual">
-            <div className="about-image" role="img" aria-label="Залуу сайн дурынхан мод тарьж буй нь" />
+            <div className="about-image">
+              <svg role="img" aria-label="Хуванцар цуглуулах сургуулийн сав" viewBox="0 0 300 300" fill="none">
+                <path d="M150 52c-2-22 9-38 28-45 2 19-7 34-28 45Zm-2 2c-17-16-33-17-50-8 13 16 29 18 50 8Z" fill="#658A5C" />
+                <path d="M149 52v26" stroke="#658A5C" strokeWidth="4" strokeLinecap="round" />
+                <path d="M104 94h91l-9 154h-73l-9-154Z" fill="#78946F" />
+                <path d="M96 82h107v19H96z" fill="#526F4E" />
+                <path d="M125 120v102m26-102v102m26-102v102" stroke="#DDE8C7" strokeWidth="5" strokeLinecap="round" />
+                <path d="M67 260h166" stroke="#A7B58E" strokeWidth="3" strokeLinecap="round" />
+                <circle cx="75" cy="220" r="13" fill="#D6D9A2" />
+                <circle cx="228" cy="190" r="9" fill="#D6D9A2" />
+              </svg>
+            </div>
             <div className="about-caption">
               <LeafMark />
-              <span>НЭГ ҮЙЛДЭЛ<br />НЭГ ИРЭЭДҮЙ</span>
+              <span>СУРГУУЛЬ<br />БИДНИЙ ОРЧИН</span>
             </div>
           </div>
           <div className="about-copy">
             <p className="eyebrow"><span /> БИДНИЙ ТУХАЙ</p>
-            <h2>Байгаль дэлхийд<br />хайраа <em>үйлдлээр.</em></h2>
+            <h2>Бидний сургууль.<br /><em>Бидний алхам.</em></h2>
             <p className="body-copy">
-              EcoClub бол байгальд ээлтэй амьдралын хэв маягийг түгээж,
-              бодит өөрчлөлт бүтээхээр нэгдсэн залуусын хамт олон. Бид том
-              өөрчлөлт жижиг алхмаас эхэлдэг гэдэгт итгэдэг.
+              Бид бол сургуулийнхаа орчныг илүү цэвэр, ногоон байлгахыг хүсдэг сурагчдын эко клуб.
             </p>
-            <p className="body-copy">
-              Хамтдаа мод тарьж, хогоо ангилж, мэдлэгээ хуваалцсанаар илүү
-              ногоон маргаашийг өнөөдрөөс бүтээнэ.
-            </p>
-            <a className="text-link dark-link" href="#initiatives">
-              Бидний ажлуудтай танилцах <span aria-hidden="true">↗</span>
+            <a className="text-link dark-link" href="#work">
+              Бидний ажлыг харах <span aria-hidden="true">↗</span>
             </a>
           </div>
         </section>
 
-        <section className="initiatives section-pad" id="initiatives">
+        <section className="initiatives section-pad" id="work">
           <div className="page-width">
             <div className="section-heading">
               <div>
-                <p className="eyebrow"><span /> БИД ЮУ ХИЙДЭГ ВЭ?</p>
-                <h2>Өөрчлөлт <em>эндээс</em> эхэлнэ.</h2>
+                <p className="eyebrow"><span /> БИДНИЙ АЖИЛ</p>
+                <h2>Хийсэн ба <em>төлөвлөж буй.</em></h2>
               </div>
-              <p className="heading-note">Санаа бүр үйлдэл болоход,<br />ирээдүй илүү ногоон болно.</p>
+              <p className="heading-note">Бодит ажлаа, дараагийн санаанаасаа<br />ялгаж хуваалцъя.</p>
             </div>
             <div className="initiative-grid">
-              {initiatives.map((item) => (
+              {activities.map((item) => (
                 <article className={`initiative-card ${item.tone}`} key={item.number}>
                   <div className="card-top">
-                    <span className="card-number">{item.number} / 03</span>
-                    <span className="card-icon" aria-hidden="true">{item.icon}</span>
+                    <span className="card-number">{item.number}</span>
+                    <span className="card-icon" aria-hidden="true"><LeafMark /></span>
                   </div>
                   <div>
-                    <span className="card-label">{item.label}</span>
+                    <span className="card-label">{item.status}</span>
                     <h3>{item.title}</h3>
                     <p>{item.description}</p>
                   </div>
-                  <a href="#events" aria-label={`${item.title} санаачилгын эвентүүд`} className="card-arrow">↗</a>
                 </article>
               ))}
             </div>
           </div>
-        </section>
-
-        <section className="events section-pad page-width" id="events">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow"><span /> ХАМТДАА ХИЙЦГЭЭЕ</p>
-              <h2>Дэлхийгээ хамгаалах <em>өдрүүд.</em></h2>
-            </div>
-            <p className="events-intro">Жил бүрийн олон улсын аян, өдрүүдэд нэгдэж өөрийн орчиндоо бодит алхам хийгээрэй.</p>
-          </div>
-          <div className="event-list">
-            {events.map((event) => (
-              <article className="event-row" key={event.title}>
-                <div className="event-date">
-                  <strong>{event.day}</strong>
-                  <span>{event.month}</span>
-                </div>
-                <div className="event-title">
-                  <span className="event-tag">{event.tag}</span>
-                  <h3>{event.title}</h3>
-                </div>
-                <p className="event-detail">{event.detail}</p>
-                <a className="event-arrow" href={event.href} target="_blank" rel="noreferrer" aria-label={`${event.title} албан ёсны мэдээллийг нээх`}>↗</a>
-              </article>
-            ))}
-          </div>
-          <p className="event-disclaimer">Эдгээр нь олон улсын давтамжит өдрүүд бөгөөд орон нутгийн арга хэмжээний огноо, бүртгэл жил бүр өөрчлөгдөж болно.</p>
         </section>
 
         <section className="join-section" id="join">
@@ -245,14 +149,13 @@ export default function Home() {
           <div className="page-width join-layout">
             <div className="join-copy">
               <p className="eyebrow"><span /> ЧИ БИДЭНТЭЙ НЭГДЭХ ҮҮ?</p>
-              <h2>Сайн сайхан<br />өөрчлөлтийн <em>нэг хэсэг бол.</em></h2>
+              <h2>Эко клубт<br /><em>нэгдээрэй.</em></h2>
               <p className="join-description">
-                Чиний жижиг оролцоо бидний хамтын том өөрчлөлт. Мэдээллээ
-                үлдээгээрэй, удахгүй холбогдоно.
+                Клубийн үйл ажиллагаанд оролцох сонирхолтой бол мэдээллээ үлдээгээрэй.
               </p>
               <div className="join-perks">
-                <span><b>✓</b> Урам зоригтой хамт олон</span>
-                <span><b>✓</b> Бодит үйл ажиллагаанд оролцох</span>
+                <span><b>✓</b> Сургуулийнхаа орчинд туслах</span>
+                <span><b>✓</b> Эко дадалд суралцах</span>
               </div>
             </div>
             <JoinForm />
