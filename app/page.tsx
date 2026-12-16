@@ -1,4 +1,5 @@
 import JoinForm from "@/components/join-form";
+import EcoBroadcast from "@/components/eco-broadcast";
 import SiteHeader from "@/components/site-header";
 
 const activities = [
@@ -19,8 +20,8 @@ const activities = [
   {
     number: "03",
     status: "ЦААШДЫН САНАА",
-    title: "Дараагийн алхмууд",
-    description: "Хоёрдугаар сард thrift event хийх санаатай. Дараа нь цаас ангилах хэсэг нэмэх боломжийг судална.",
+    title: "Цаас, савны ангилал",
+    description: "Сургуулийн анги бүрт цаас ба савны тусдаа ангилал нэмэхийг судална.",
     tone: "blue",
   },
 ];
@@ -85,6 +86,8 @@ export default function Home() {
           </div>
           <div className="hero-index"><LeafMark /> ЖИЖИГ АЛХАМ</div>
         </section>
+
+        <EcoBroadcast />
 
         <section className="about section-pad page-width" id="about">
           <div className="about-visual">
