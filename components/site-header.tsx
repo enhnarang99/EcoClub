@@ -13,6 +13,8 @@ function LeafMark() {
 
 const links = [
   { href: "#broadcast", label: "Өдөр тутмын мэдээ" },
+  { href: "#game", label: "Тоглоом" },
+  { href: "#sorting", label: "Хогоо ангилъя" },
   { href: "#about", label: "Бидний тухай" },
   { href: "#work", label: "Бидний ажил" },
 ];

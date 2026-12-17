@@ -53,7 +53,7 @@ export default function JoinForm() {
 
   return (
     <form className="join-form" onSubmit={handleSubmit}>
-      <p className="form-heading">Эхний алхмаа өнөөдөр хийгээрэй.</p>
+      <p className="form-heading">Сонирхож байвал, бидэнтэй холбогдоорой.</p>
       <label htmlFor="join-name">Таны нэр</label>
       <input
         autoComplete="name"

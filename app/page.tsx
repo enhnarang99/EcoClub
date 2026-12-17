@@ -1,5 +1,6 @@
 import JoinForm from "@/components/join-form";
 import EcoBroadcast from "@/components/eco-broadcast";
+import PlasticRunner from "@/components/plastic-runner";
 import SiteHeader from "@/components/site-header";
 
 const activities = [
@@ -14,14 +15,14 @@ const activities = [
     number: "02",
     status: "ЭНЭ ЖИЛИЙН ТӨЛӨВЛӨГӨӨ",
     title: "Анги бүрт хуванцрын сав",
-    description: "Сургуулийнхаа анги бүрт хуванцар цуглуулах сав байрлуулахаар төлөвлөж байна.",
+    description: "Дараагийн алхам: анги бүрт хуванцар сав хийх газар гаргах.",
     tone: "sand",
   },
   {
     number: "03",
     status: "ЦААШДЫН САНАА",
     title: "Цаас, савны ангилал",
-    description: "Сургуулийн анги бүрт цаас ба савны тусдаа ангилал нэмэхийг судална.",
+    description: "Цаас, хуванцрыг тус тусад нь цуглуулах боломжийг судалж байна.",
     tone: "blue",
   },
 ];
@@ -69,7 +70,7 @@ export default function Home() {
               <em>ногоон алхам.</em>
             </h1>
             <p className="hero-copy">
-              Сургуульдаа хог ангилах боломж бүрдүүлж, байгальд ээлтэй дадлыг дэмжинэ.
+              Хогоо ангилах нь том ажил биш. Найзуудтайгаа хамт жижиг алхмаас эхэлье.
             </p>
             <div className="hero-actions">
               <a className="button button-lime" href="#join">
@@ -88,6 +89,47 @@ export default function Home() {
         </section>
 
         <EcoBroadcast />
+
+        <PlasticRunner />
+
+        <section className="waste-guide section-pad" id="sorting">
+          <div className="page-width">
+            <div className="section-heading">
+              <div>
+                <p className="eyebrow"><span /> ХОГОО АНГИЛЪЯ</p>
+                <h2>Эхлээд <em>юуг хаана хийхээ</em><br />мэдчихье.</h2>
+              </div>
+              <p className="heading-note">Хаяхаасаа өмнө хоёр секунд бодоход л болно. Эргэлзвэл сургуулийнхаа ангилах савны тэмдэглэгээг шалгаарай.</p>
+            </div>
+            <div className="sorting-grid">
+              <article className="sorting-card sorting-plastic">
+                <span className="sorting-icon" aria-hidden="true">♻</span>
+                <span className="sorting-label">ХУВАНЦАР САВ</span>
+                <h3>Хоослоод, зайлаад.</h3>
+                <p>Ундааны савыг шингэнгүй, боломжтой бол зайлаад хуванцрын саванд хийгээрэй. Тагийг нь салгах эсэхийг тухайн цэгийн заавраас хараарай.</p>
+              </article>
+              <article className="sorting-card sorting-paper">
+                <span className="sorting-icon" aria-hidden="true">▤</span>
+                <span className="sorting-label">ЦААС</span>
+                <h3>Цэвэр, хуурай байлга.</h3>
+                <p>Дэвтэр, сонин, цэвэр цаасаа тусад нь хураагаарай. Тос болсон эсвэл норсон цаасыг дахин боловсруулахад тохирохгүй байж болно.</p>
+              </article>
+              <article className="sorting-card sorting-food">
+                <span className="sorting-icon" aria-hidden="true">◌</span>
+                <span className="sorting-label">ХҮНСНИЙ ҮЛДЭГДЭЛ</span>
+                <h3>Бусадтай нь бүү холь.</h3>
+                <p>Боломжтой бол хоолны үлдэгдлийг дахивраас тусад нь хий. Танай сургууль тусгай савгүй бол багш эсвэл үйлчлэгчээс нь асуугаарай.</p>
+              </article>
+              <article className="sorting-card sorting-special">
+                <span className="sorting-icon" aria-hidden="true">!</span>
+                <span className="sorting-label">ЗАЙ, ЭЛЕКТРОНИК</span>
+                <h3>Ердийн хог биш шүү.</h3>
+                <p>Зай, жижиг электрон хэрэгслийг энгийн хогт бүү хий. Тусгай цуглуулах цэг хаана байдгийг том хүнээс асуугаарай.</p>
+              </article>
+            </div>
+            <p className="sorting-note">Ангилах журам цэг бүрт өөр байж болно — эргэлзвэл хүлээн авах газрын зааврыг дагаарай.</p>
+          </div>
+        </section>
 
         <section className="about section-pad page-width" id="about">
           <div className="about-visual">
@@ -112,7 +154,7 @@ export default function Home() {
             <p className="eyebrow"><span /> БИДНИЙ ТУХАЙ</p>
             <h2>Бидний сургууль.<br /><em>Бидний алхам.</em></h2>
             <p className="body-copy">
-              Бид бол сургуулийнхаа орчныг илүү цэвэр, ногоон байлгахыг хүсдэг сурагчдын эко клуб.
+              Бид сургууль дээрээ хэрэгтэй өөрчлөлтүүдийг найзуудтайгаа хамт туршиж үздэг. Эхний алхам маань хогоо зөв ангилж сурах.
             </p>
             <a className="text-link dark-link" href="#work">
               Бидний ажлыг харах <span aria-hidden="true">↗</span>
@@ -154,7 +196,7 @@ export default function Home() {
               <p className="eyebrow"><span /> ЧИ БИДЭНТЭЙ НЭГДЭХ ҮҮ?</p>
               <h2>Эко клубт<br /><em>нэгдээрэй.</em></h2>
               <p className="join-description">
-                Клубийн үйл ажиллагаанд оролцох сонирхолтой бол мэдээллээ үлдээгээрэй.
+                Маягтыг бөглөөд явуулчих. Юунд оролцмоор байгаагаа сонгоорой — бид тантай холбогдоно.
               </p>
               <div className="join-perks">
                 <span><b>✓</b> Сургуулийнхаа орчинд туслах</span>

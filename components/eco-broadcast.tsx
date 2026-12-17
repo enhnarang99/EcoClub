@@ -51,7 +51,7 @@ export default function EcoBroadcast() {
       <div className="dashboard-heading">
         <div>
           <p className="eyebrow"><span /> ӨДӨР ТУТМЫН МЭДЭЭ</p>
-          <h2>Улаанбаатарын цаг агаар,<br /><em>бидний экологийн нөлөө.</em></h2>
+          <h2>Өнөөдрийн Улаанбаатар,<br /><em>манай жижиг сорил.</em></h2>
         </div>
         <span className="data-badge">ШУУД МЭДЭЭ · УЛААНБААТАР</span>
       </div>
@@ -71,7 +71,7 @@ export default function EcoBroadcast() {
 
         <article className="planet-note plastic-challenge">
           <div className="note-heading"><span aria-hidden="true">◆</span> 7 ХОНОГИЙН ХУВАНЦАР СОРИЛ</div>
-          <p>Өнөөдрийн хэрэглэсэн нэг удаагийн хуванцар зүйлээ тооцоорой.</p>
+          <p>Өнөөдөр хэдэн удаагийн хуванцар хэрэглэснээ тэмдэглээд үзээрэй. Маргааш нэгээр цөөлж чадах уу?</p>
           <div className="plastic-counter" aria-label="7 хоногт хэрэглэсэн хуванцар зүйлс">
             <button type="button" aria-label="Хуванцар ашигласан тоог бууруулах" onClick={() => setItems((value) => Math.max(0, value - 1))}>−</button>
             <strong>{items}</strong>
@@ -81,7 +81,7 @@ export default function EcoBroadcast() {
         </article>
       </div>
 
-      <p className="broadcast-source">Цаг агаар ба агаарын чанарын мэдээллийг Open-Meteo API-аас автоматаар шинэчилнэ.</p>
+      <p className="broadcast-source">Цаг агаар, агаарын чанарын тоо Open-Meteo-оос ирдэг. Харин сорилын тоог чи өөрөө тэмдэглэнэ.</p>
     </section>
   );
 }
